@@ -1,8 +1,10 @@
-## Hi there 👋
+### 醵
+
+- 🌱 Hello, I'm Ckyac!
+- 😄 Have a Good Day!
+- 🤦
 
 <!--
-**Ckyac/Ckyac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
