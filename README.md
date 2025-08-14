@@ -1,7 +1,6 @@
-### 醵
+### 🐣
 
-- 🌱 Hello, I'm Ckyac!
-- 😄 Have a Good Day!
+- 🌱 I am a bird.
 - 🤦
 
 <!--
